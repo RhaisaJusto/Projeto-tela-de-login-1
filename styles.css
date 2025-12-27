@@ -1,0 +1,141 @@
+/* Importando a fonte Poppins do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif; /* Aplicando a fonte Poppins globalmente */
+}
+
+body 
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Altura mínima da tela, fazendo com que o Body ocupe a tela toda e centralize o login */
+    background: url('./img/login.jpg'); /* Imagem de fundo */
+    background-size: cover; /* Faz a imagem cobrir todo o body */
+    background-position: center; /* Centraliza a imagem */
+
+}
+
+.container 
+{
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba (255, 255, 255, 0.2);
+    border-radius: 10px;
+    color: #fff;
+    padding: 30px 40px; /* Espaçamento interno do container , 30px cima/baixo e 40px esquerda/direita */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(30px); /* Efeito de desfoque no fundo do container */
+}
+
+.container h1 
+{
+    font-size: 36px;
+    text-align: center;
+}
+
+.input-box 
+{
+    position: relative; /* Para posicionar o ícone dentro da caixa de entrada */
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input /*estilizando o input dentro do input-box*/
+{
+width: 100%; /*ocupando todo o espaço dentro do input-box*/
+height: 100%;
+background-color: transparent;
+border: 2px solid rgba(0, 0, 0, 0.2);
+border-radius: 40px ;
+outline: none;
+font-size: 16px;
+color: #fff;
+padding: 20px 45px 20px 20px; /* Espaçamento interno do input, 20px cima/baixo, 45px direita (para o ícone) e 20px esquerda */
+}
+
+.input-box input::placeholder /*estilizando o placeholder do input*/
+{
+    color: #c5c5c5;
+}
+
+.input-box i /*estilizando o ícone dentro do input-box*/
+{
+    position: absolute; /*para posicionar o icone em um local específico dentro do input-box*/
+    right: 20px; /*20px da direita*/
+    top: 50%; /*aqui ele encontra o meio e COMEÇA o icone do meio*/
+    transform: translateY(-50%); /*aqui ele ajusta o icone para ficar exatamente no meio*/
+    font-size: 20px;
+}
+
+.remember-forgot
+{
+    display: flex;
+    justify-content: space-between; /*coloca lado a lado, com o máximo de espaço entre eles*/
+    margin: -15px 0 15px;
+}
+
+.remember-forgot label input 
+{
+    accent-color: #fff; /*cor do checkbox*/
+    margin-right: 5px; /*espaço entre o checkbox e o texto*/
+}
+
+.remember-forgot a 
+{
+    text-decoration: none;
+    color: #fff;
+    
+}
+
+.remember-forgot a:hover /*efeito ao passar o mouse por cima do link, entra na classe remember-forgot, entra no link a e coloca um hover nele*/
+{
+    text-decoration: underline;
+}
+
+.login
+{
+    width: 100%;
+    height: 50px;
+    background-color: #fff;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+.login:hover /*efeito ao passar o mouse por cima do botão de login*/
+{
+    background-color: transparent;
+    border: 2px solid rgba(225, 225, 225, 0.2);
+    color: #fff;
+    transition: 0.5s;
+}
+
+.register-link
+{
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.register-link a 
+{
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+}
+
+.register-link a:hover 
+{
+    text-decoration: underline;
+}
